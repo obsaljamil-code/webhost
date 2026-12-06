@@ -1,1 +1,0 @@
-{"hosting":{"public":".","cleanUrls":true,"ignore":["firebase.json","vercel.json","_redirects","**/.*","**/node_modules/**"],"rewrites":[{"source":"/post/**","destination":"/post.html"},{"source":"/u/**","destination":"/profile.html"}]}}
