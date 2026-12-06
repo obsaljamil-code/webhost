@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://host.lavamc.dpdns.org/sitemap.xml
